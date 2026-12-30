@@ -1,0 +1,189 @@
+.finale {
+  position: relative;
+  padding-block: clamp(4.5rem, 9vw, 8rem);
+  overflow: hidden;
+  /* Keeps the poster's warm cream-and-maroon vintage language throughout */
+  background:
+    linear-gradient(180deg, var(--cream-200) 0%, #ead6b0 35%, #e2c897 100%);
+  color: var(--ink-primary);
+  transition: background 0.9s var(--ease-luxury);
+}
+
+.finale--illuminated {
+  background:
+    radial-gradient(ellipse 90% 75% at 50% 42%, rgba(0, 180, 255, 0.28), transparent 68%),
+    linear-gradient(180deg, #ead6b0 0%, #d8e7f4 42%, #0e2442 100%);
+}
+
+.finale__electric-aura {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 24%, rgba(0, 208, 255, 0.34), transparent 52%),
+    radial-gradient(circle at 20% 70%, rgba(10, 91, 255, 0.22), transparent 44%),
+    radial-gradient(circle at 80% 66%, rgba(56, 228, 255, 0.22), transparent 42%);
+  opacity: 0;
+  transition: opacity 0.95s var(--ease-luxury), transform 0.95s var(--ease-luxury);
+}
+
+.finale--illuminated .finale__electric-aura {
+  opacity: 1;
+  transform: scale(1.04);
+}
+
+.finale__container {
+  position: relative;
+  z-index: 12;
+  display: flex;
+  justify-content: center;
+}
+
+.finale__frame {
+  position: relative;
+  width: min(840px, 100%);
+  padding: clamp(2.8rem, 6vw, 4.4rem) clamp(1.5rem, 4.5vw, 3.6rem);
+  text-align: center;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, var(--cream-50) 0%, var(--cream-200) 100%);
+  border: 2px solid var(--maroon-800);
+  box-shadow:
+    0 24px 60px rgba(42, 4, 7, 0.18),
+    inset 0 0 0 8px rgba(251, 244, 228, 0.65),
+    inset 0 0 0 9.5px rgba(183, 141, 58, 0.55);
+  opacity: 0.88;
+  transform: translateY(18px);
+  transition:
+    opacity 0.85s var(--ease-luxury),
+    transform 0.85s var(--ease-luxury),
+    box-shadow 0.85s var(--ease-luxury),
+    border-color 0.85s var(--ease-luxury);
+}
+
+.finale--illuminated .finale__frame {
+  opacity: 1;
+  transform: translateY(0);
+  border-color: var(--gold-300);
+  box-shadow:
+    0 32px 84px rgba(5, 22, 54, 0.45),
+    0 0 0 2px rgba(0, 212, 255, 0.65),
+    0 0 70px rgba(0, 208, 255, 0.46),
+    inset 0 0 0 8px rgba(251, 244, 228, 0.72),
+    inset 0 0 0 9.5px rgba(183, 141, 58, 0.65);
+}
+
+.finale__corner {
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border-color: var(--gold-400);
+  border-style: solid;
+  pointer-events: none;
+  transition: border-color 0.6s ease;
+}
+
+.finale--illuminated .finale__corner {
+  border-color: var(--electric-400);
+}
+
+.finale__corner--tl { top: 16px; left: 16px; border-width: 2px 0 0 2px; }
+.finale__corner--tr { top: 16px; right: 16px; border-width: 2px 2px 0 0; }
+.finale__corner--bl { bottom: 16px; left: 16px; border-width: 0 0 2px 2px; }
+.finale__corner--br { bottom: 16px; right: 16px; border-width: 0 2px 2px 0; }
+
+.finale__kicker {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+  margin-bottom: 0.85rem;
+  transition: color 0.6s ease;
+}
+
+.finale--illuminated .finale__kicker {
+  color: var(--electric-600);
+}
+
+.finale__headline {
+  font-family: var(--font-ornate);
+  font-size: clamp(1.6rem, 4.6vw, 3.1rem);
+  font-weight: 900;
+  line-height: 1.24;
+  letter-spacing: 0.04em;
+  color: var(--maroon-800);
+}
+
+.finale__subheadline {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.4vw, 1.42rem);
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  color: var(--maroon-700);
+  margin-top: 0.4rem;
+}
+
+.finale__cta-wrap {
+  margin-top: 2rem;
+  margin-bottom: 1.5rem;
+  display: flex;
+  justify-content: center;
+}
+
+.finale__cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.8rem;
+  padding: clamp(1.1rem, 2.4vw, 1.4rem) clamp(2.4rem, 6vw, 3.8rem);
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: clamp(0.95rem, 2.2vw, 1.18rem);
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--cream-50);
+  background: linear-gradient(135deg, var(--maroon-700) 0%, var(--maroon-900) 100%);
+  border: 2.5px solid var(--gold-300);
+  box-shadow:
+    0 18px 42px rgba(42, 4, 7, 0.34),
+    0 0 28px rgba(213, 176, 95, 0.45);
+  transition: transform 0.35s var(--ease-luxury), box-shadow 0.45s ease;
+}
+
+.finale--illuminated .finale__cta-btn {
+  color: var(--maroon-900);
+  background: linear-gradient(135deg, #fffaf0 0%, var(--gold-200) 50%, var(--gold-300) 100%);
+  border-color: var(--gold-500);
+  box-shadow:
+    0 18px 44px rgba(5, 22, 54, 0.38),
+    0 0 0 5px rgba(0, 208, 255, 0.4),
+    0 0 46px rgba(0, 208, 255, 0.72);
+}
+
+.finale__cta-btn:hover {
+  transform: translateY(-4px) scale(1.03);
+}
+
+.finale--illuminated .finale__cta-btn:hover {
+  box-shadow:
+    0 24px 52px rgba(5, 22, 54, 0.45),
+    0 0 0 7px rgba(0, 208, 255, 0.56),
+    0 0 68px rgba(0, 208, 255, 0.9);
+}
+
+.finale__tagline {
+  font-family: var(--font-display);
+  font-size: clamp(0.76rem, 1.8vw, 0.9rem);
+  font-weight: 700;
+  letter-spacing: 0.24em;
+  color: var(--maroon-700);
+}
+
+@media (max-width: 560px) {
+  .finale__cta-btn {
+    width: 100%;
+    padding-inline: 1.5rem;
+  }
+}

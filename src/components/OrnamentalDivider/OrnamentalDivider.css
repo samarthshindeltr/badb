@@ -1,0 +1,39 @@
+.ornamental-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 340px;
+  margin: 1.1rem auto;
+}
+
+.ornamental-divider--compact {
+  max-width: 210px;
+  margin: 0.65rem auto;
+}
+
+.ornamental-divider--maroon {
+  color: var(--maroon-700);
+}
+
+.ornamental-divider--gold {
+  color: var(--gold-300);
+}
+
+.ornamental-divider--electric {
+  color: var(--electric-400);
+}
+
+.ornamental-divider__line {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, currentColor, transparent);
+  opacity: 0.55;
+}
+
+.ornamental-divider__motif {
+  width: 72px;
+  height: 20px;
+  flex-shrink: 0;
+}

@@ -1,0 +1,28 @@
+.fireworks-veil {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: calc(var(--z-fireworks) - 2);
+  opacity: 0;
+  will-change: opacity;
+}
+
+.fireworks-illumination {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: calc(var(--z-fireworks) - 1);
+  opacity: 0;
+  mix-blend-mode: screen;
+  will-change: opacity;
+}
+
+.fireworks-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: var(--z-fireworks);
+  display: block;
+}
